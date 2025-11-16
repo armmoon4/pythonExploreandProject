@@ -1,0 +1,16 @@
+[
+    {
+        "roll": 12,
+        "name": "Rashid",
+        "student_class": "5",
+        "subject": "English",
+        "marks": 12
+    },
+    {
+        "roll": 2,
+        "name": "",
+        "student_class": "22",
+        "subject": "2",
+        "marks": 2
+    }
+]
